@@ -27,5 +27,3 @@ Lruler.target = function () {
     }, Infinity)
 }
 ```
-****
-![](https://github-readme-stats.vercel.app/api?username=Lruler)
